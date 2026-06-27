@@ -1,0 +1,95 @@
+.body{
+  font-family: Roboto, Arial;
+}
+.div2{
+  border-top-width: 2px;
+  border-top-style: solid;
+  border-top-color:grey;
+    border-bottom-width: 2px;
+  border-bottom-style: solid;
+  border-bottom-color:grey;  
+   border-left-width: 2px;
+  border-left-style: solid;
+  border-left-color: grey;
+    border-right-width: 2px;
+  border-right-style: solid;
+  border-right-color: grey;
+  border-radius: 6px;
+  height: 390px;
+  width: 400px;
+  margin-left: 470px;
+  margin-top: 10px;
+}
+.i1{
+margin-left: 10px;
+}
+.p5{
+  margin-top: 21px;
+  margin-top: 70px;
+  margin-left: 70px;
+  font-size: 20px;
+  color: rgb(228, 167, 13);
+}
+.p6{
+   margin-left: 40px;
+  font-size: 20px;
+  color: orange;
+}
+.i2{
+margin-left: 10px;
+}
+.p7{
+   margin-left: 45px;
+    font-size: 20px;
+    color: deepskyblue;
+}
+.i3{
+  margin-left: 10px;
+}
+.p8{
+   margin-left: 15px;
+    font-size: 15px;
+    color: red
+}
+.i4{
+  margin-left: 5px;
+}
+.b3{
+  margin-left: 280px;
+  margin-top: 40px;
+  cursor: pointer;
+  background-color: rgb(116, 231, 193);
+  height: 30px;
+  width: 80px;
+  color: chocolate;
+  border-radius: 6px;
+}
+.b3:hover{
+  background-color: rgb(18, 111, 203);
+  color: black;
+}
+.b3:active{
+  background-color: rgb(24, 193, 24);
+  color: black;
+}
+.b4{
+  margin-left: 30px;
+ cursor: pointer;
+  background-color: crimson;
+  height: 30px;
+  width: 80px;
+  color: black;
+  border-radius: 6px;
+}
+.p10{
+  margin-top: -48px;
+ 
+}
+.b4:hover{
+  background-color: rgb(221, 250, 31);
+  color: black;
+}
+.b4:active{
+  background-color: rgb(193, 24, 24);
+  color: black;
+}
